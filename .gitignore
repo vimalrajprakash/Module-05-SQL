@@ -1,0 +1,22 @@
+
+# SQL Server database files
+*.mdf
+*.ldf
+*.ndf
+
+# Database backup files
+*.bak
+*.trn
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE files
+.vs/
+.vscode/
+*.user
+
+# Windows files
+Thumbs.db
+Desktop.ini
